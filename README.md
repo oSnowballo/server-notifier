@@ -227,8 +227,5 @@ server-notifier/
 
 [![CC0 1.0 Universal](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-本项目原创的源码、文档、脚本和测试素材采用 **[CC0 1.0 Universal](LICENSE)**（公有领域贡献）发布。
-在法律允许的范围内，作者放弃全部著作权及相关权利；你可以复制、修改、分发和商用，无需署名。
-
 第三方组件（包括 Gradle、Android Gradle Plugin、OkHttp、`websockets` 等）以及 APK 等构建产物中的第三方部分
 不在此 CC0 声明范围内，仍适用各自的许可证。详见各依赖项目附带的许可证信息。
