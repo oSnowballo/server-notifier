@@ -4,6 +4,8 @@
 
 无界面 Android 应用：通过 WebSocket 长连接接收服务器消息并弹出通知。仓库附带可直接运行的 Python 测试服务器。
 
+> **AI 生成说明**：本仓库的代码、文档和测试均由 AI 生成。
+
 > 已在 vivo V2270A（Android 15）真机验证。安装包：[dist/ServerNotifier-debug.apk](dist/ServerNotifier-debug.apk)。
 
 ## 快速开始
